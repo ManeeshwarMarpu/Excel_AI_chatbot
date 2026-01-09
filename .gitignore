@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+backend/rag/vector_store/
+*.faiss
