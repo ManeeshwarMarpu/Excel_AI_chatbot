@@ -1,6 +1,23 @@
+# Python
 venv/
+.env
 __pycache__/
 *.pyc
-.env
+
+# Vector DB / RAG
 backend/rag/vector_store/
 *.faiss
+
+# Node
+node_modules/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / cache
+*.log
+*.tmp
